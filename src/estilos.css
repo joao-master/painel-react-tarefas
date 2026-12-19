@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f4f6f8;
+  color: #1c2733;
+}
+.pagina { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+header h1 { margin: 0 0 4px; }
+header p { margin: 4px 0; color: #52616e; }
+.aviso {
+  background: #fff4d6; border: 1px solid #e3c565; border-radius: 8px;
+  padding: 8px 12px; color: #6b5510;
+}
+.erro { color: #b3261e; }
+.nova-tarefa, .ferramentas {
+  display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0;
+}
+input[type="text"], .nova-tarefa input, .ferramentas input {
+  flex: 1; min-width: 180px; padding: 10px 12px;
+  border: 1px solid #c4ced6; border-radius: 8px; font-size: 15px;
+}
+button {
+  padding: 10px 16px; border: 0; border-radius: 8px;
+  background: #1763d6; color: #fff; font-size: 15px; cursor: pointer;
+}
+button:hover { background: #1253b5; }
+.filtros { display: flex; gap: 6px; }
+.filtros button { background: #e3e9ef; color: #1c2733; }
+.filtros button.ativo { background: #1763d6; color: #fff; }
+.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lista li {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: #fff; border: 1px solid #dde4ea; border-radius: 10px; padding: 14px 16px;
+}
+.lista label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+.lista small { display: block; color: #52616e; margin-top: 2px; }
+.lista li.concluida strong { text-decoration: line-through; color: #7a8794; }
+.apagar { background: #eef1f4; color: #b3261e; }
+.apagar:hover { background: #fbe9e7; }
